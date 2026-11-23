@@ -1,0 +1,49 @@
+version: 1
+
+# Converted from Zenodo record 10987575 (https://zenodo.org/records/10987575).
+project:
+  id: isp-passos-2023-enso-coffee
+  title: "Understanding the historical and future impacts of ENSO on climate and coffee production in Colombia and Indonesia"
+  doi: 10.5281/zenodo.10987575
+  date: 2024-04-17
+  authors:
+  - name:
+      given: "Elisa"
+      family: "Passos"
+    orcid: 0000-0003-4597-3730
+    affiliations:
+    - "Physical Oceanography Laboratory at the Universidade do Estado do Rio de Janeiro"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Lakhvinder"
+      family: "Kaur"
+    orcid: 0000-0001-8425-761X
+    affiliations:
+    - "SGTB Khalsa College, University of Delhi"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Ninibeth"
+      family: "Sarmiento Herrera"
+    orcid: 0000-0002-7912-5708
+    affiliations:
+    - "National Research Coffee Center - Cenicafé"
+    # roles: from the CRediT sheet
+  keywords:
+  - "standardized precipitation index"
+  - "nino 3.4 index"
+  - "crop/plant yields"
+  github: https://github.com/impact-scholars/passos-2023-enso-coffee
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://www.youtube.com/watch?v=fR_JKVHHoAE&list=PLnpWOQFK76grlVvn-5dT2UhzNgIjHElaZ&index=8
+  - file: "CISP2024-ENSO-Climate-Coffee-Colombia-Indonesia-code.zip"
+    title: Code
+  options:
+    youtube: https://www.youtube.com/watch?v=fR_JKVHHoAE&list=PLnpWOQFK76grlVvn-5dT2UhzNgIjHElaZ&index=8
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: climatematch-2023
