@@ -1,37 +1,45 @@
 version: 1
 
-# Converted from Zenodo record 10987575 (https://zenodo.org/records/10987575).
+# Converted from Zenodo record 10987575 (https://zenodo.org/records/10987575): manuscript PDF,
+# figure and legend, public summary, CRediT sheet, code and supplementary archive.
 project:
   id: isp-passos-2023-enso-coffee
-  title: "Understanding the historical and future impacts of ENSO on climate and coffee production in Colombia and Indonesia"
+  title: Understanding the historical and future impacts of ENSO on climate and coffee production in Colombia and Indonesia
   doi: 10.5281/zenodo.10987575
   date: 2024-04-17
   authors:
   - name:
-      given: "Elisa"
-      family: "Passos"
+      given: Elisa
+      family: Passos
     orcid: 0000-0003-4597-3730
+    email: elisanpassos@gmail.com
+    corresponding: true
     affiliations:
-    - "Physical Oceanography Laboratory at the Universidade do Estado do Rio de Janeiro"
-    # roles: from the CRediT sheet
+    - Physical Oceanography Laboratory at the Universidade do Estado do Rio de Janeiro
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Validation, Visualization, Writing - original draft, Writing - review & editing]
   - name:
-      given: "Lakhvinder"
-      family: "Kaur"
+      given: Lakhvinder
+      family: Kaur
     orcid: 0000-0001-8425-761X
+    email: lakhvinderkaurbasra@gmail.com
+    corresponding: true
     affiliations:
-    - "SGTB Khalsa College, University of Delhi"
-    # roles: from the CRediT sheet
+    - SGTB Khalsa College, University of Delhi
+    roles: [Conceptualization, Formal analysis, Investigation, Methodology, Validation, Visualization, Writing - original draft, Writing - review & editing]
   - name:
-      given: "Ninibeth"
-      family: "Sarmiento Herrera"
+      given: Ninibeth
+      family: Sarmiento Herrera
+      literal: Ninibeth Sarmiento Herrera
     orcid: 0000-0002-7912-5708
+    email: ngsarmientoh@unal.edu.co
+    corresponding: true
     affiliations:
-    - "National Research Coffee Center - Cenicafé"
-    # roles: from the CRediT sheet
+    - National Coffee Research Centre - Cenicafé
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Validation, Visualization, Writing - original draft, Writing - review & editing]
   keywords:
-  - "standardized precipitation index"
-  - "nino 3.4 index"
-  - "crop/plant yields"
+  - standardized precipitation index
+  - nino 3.4 index
+  - crop/plant yields
   github: https://github.com/impact-scholars/passos-2023-enso-coffee
   bibliography:
   - bib.bib
@@ -40,8 +48,10 @@ project:
   downloads:
   - title: Seminar Presentation
     url: https://www.youtube.com/watch?v=fR_JKVHHoAE&list=PLnpWOQFK76grlVvn-5dT2UhzNgIjHElaZ&index=8
-  - file: "CISP2024-ENSO-Climate-Coffee-Colombia-Indonesia-code.zip"
+  - file: CISP2024-ENSO-Climate-Coffee-Colombia-Indonesia-code.zip
     title: Code
+  - title: Supplementary material (notebooks, data and figures, 77 MB)
+    url: https://zenodo.org/records/10987575/files/CISP2024-ENSO-Climate-Coffee-Colombia-Indonesia-supplementary.zip?download=1
   options:
     youtube: https://www.youtube.com/watch?v=fR_JKVHHoAE&list=PLnpWOQFK76grlVvn-5dT2UhzNgIjHElaZ&index=8
     oaktree-sapling:
