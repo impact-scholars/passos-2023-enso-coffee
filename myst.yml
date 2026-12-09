@@ -55,5 +55,4 @@ project:
   options:
     youtube: https://www.youtube.com/watch?v=fR_JKVHHoAE&list=PLnpWOQFK76grlVvn-5dT2UhzNgIjHElaZ&index=8
     oaktree-sapling:
-      version: v0.4.0-dev.12
       edition: climatematch-2023
